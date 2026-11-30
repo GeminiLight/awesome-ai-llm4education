@@ -1931,6 +1931,12 @@ Selected education and learning sciences venues include:
 
     EMNLP, 2022. [`conference`](https://aclanthology.org/2022.emnlp-main.277/)
 
+12. **Adversarial Math Word Problem Generation**
+
+    *Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra*
+
+    EMNLP Findings, 2024. [`conference`](https://aclanthology.org/2024.findings-emnlp.292/) [`code`](https://github.com/ruoyuxie/adversarial_mwps_generation)
+
 ### [Language Learning](#content)
 
 1. **GPT-4 as a Homework Tutor Can Improve Student Engagement and Learning Outcomes**
